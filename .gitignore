@@ -1,0 +1,102 @@
+# Build directories
+build/
+build_*/
+
+# Generated images
+*.ppm
+*.png
+
+# Generated profiling/benchmark outputs
+*.gcov
+*.gcda
+*.gcno
+gmon.out
+cachegrind.out
+coverage.info
+coverage_html/
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Benchmark/profiling text outputs
+bench_*.txt
+can_*.txt
+gap_*.txt
+stream_*.txt
+*_output.txt
+*_results.txt
+*_results.csv
+compile_error.txt
+verbose_output.txt
+render_output.txt
+chunk_sweep_results.txt
+clean_benchmark.txt
+faang_benchmark.txt
+false_sharing_results.txt
+final_benchmark.txt
+final_canonical.txt
+final_results.txt
+flag_ablation_results.txt
+scaling_results.txt
+weak_superlinear_results.txt
+canonical_final.txt
+canonical_results.txt
+
+# Profiling results (generated)
+profiling_results/*.gcov
+profiling_results/*.txt
+profiling_results/*.ppm
+profiling_results/*.info
+profiling_results/coverage_html/
+profiling_results/cachegrind.out
+
+# Submission archives
+hpc_submission/
+profiling.zip
+
+# Scratch/notes files
+*.md.bak
+gaps1.txt
+imp2.txt
+new.txt
+help.txt
+ref.txt
+ppm_error.txt
+OpenMpgaps.txt
+prd.md
+prof.md
+can_stderr.txt
+can_stdout.txt
+
+# Compiled report
+*.pdf
+
+# Compiled batch files
+compile_report.bat
+
+# Stream benchmark (generated)
+stream_bench.c
+stream_bench.exe
+stream_exact.txt
+stream_out.txt
+stream_raw.txt
+
+# LIKWID output
+likwid_*.txt
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
