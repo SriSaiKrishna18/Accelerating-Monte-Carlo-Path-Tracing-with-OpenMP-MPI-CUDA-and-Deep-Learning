@@ -73,6 +73,8 @@ prd.md
 prof.md
 can_stderr.txt
 can_stdout.txt
+cuda_gaps.txt
+compile_64reg.txt
 
 # Compiled report
 *.pdf
